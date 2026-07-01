@@ -14,7 +14,6 @@
 - [Usage](#usage)
 - [Results](#results)
 - [Dependencies](#dependencies)
-- [Course Information](#course-information)
 
 ---
 
@@ -245,21 +244,3 @@ Benchmarked over **50 randomly generated target ratios** ranging from 1.0 to 100
 | `random` | Random ratio generation in benchmark runner |
 
 ---
-
-## Course Information
-
-This project was developed as part of a course in Artificial Intelligence / AI Foundations and Applications.
-
-**GitHub Repository:** [https://github.com/ObiWanCodenobi1/aifa_project](https://github.com/ObiWanCodenobi1/aifa_project)
-
----
-
-## Notes on the Linkage Solver
-
-`linkage.py` is a self-contained bonus module that demonstrates the same CSP + backtracking paradigm applied to a different mechanical problem — 4-bar linkage synthesis. It:
-
-- Searches for link lengths satisfying the **Grashof Crank-Rocker condition** (continuous input rotation)
-- Applies the **Triangle Inequality** as an early pruning constraint
-- Visualizes the full rotational path of all joints using `matplotlib` and `numpy`
-
-This file is independent of `gear_solver.py` and can be run on its own.
